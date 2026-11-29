@@ -1,0 +1,24 @@
+name: Refresh Cloudflare download website
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a rebuild after a new mod and launcher release
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$DEPLOY_HOOK" ]; then
+            echo "Cloudflare deploy hook is not configured. Retry the Cloudflare build manually after publishing a release."
+            exit 0
+          fi
+          case "$DEPLOY_HOOK" in
+            https://api.cloudflare.com/client/v4/*) ;;
+            *) echo "Unexpected Cloudflare deploy hook host."; exit 1 ;;
+          esac
+          curl --fail --silent --show-error --output /dev/null --request POST "$DEPLOY_HOOK"

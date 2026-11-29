@@ -2,27 +2,51 @@
     "schemaVersion":  1,
     "files":  [
                   {
+                      "sha256":  "1653C2EDCDD21E15828729EA0383F26DB830A3DF03332DE60CD52931E8A5E8E9",
+                      "path":  "site/download-map.json"
+                  },
+                  {
+                      "sha256":  "05E1A9632862F534404D3C71FBB734CA9FA047723FD9716D3CEA9DA358E81698",
+                      "path":  "site/downloads.test.mjs"
+                  },
+                  {
                       "sha256":  "F274B347C2414468D16771C8CC33595CF8A1DAD7B09D7880DC7097A2B8CC6B80",
                       "path":  "site/package.json"
                   },
                   {
-                      "sha256":  "B5706D692A489CC50E84B65FA4477C872D7313A3C09D8E421E7274B51FCC40C5",
+                      "sha256":  "6B79381894056D3844990B65665B587EEF8BE7A418D2DB3ACC51C2FCBB580D68",
                       "path":  "site/release-data.test.mjs"
                   },
                   {
-                      "sha256":  "A88786CABF27842C2E22066CB2BC4AFAA4FFC1960CAF2335D547599EB7F381FF",
+                      "sha256":  "34BFD1190B835D14108F75A9839132217F3B39D75856F56EAEF31556484BB6F2",
+                      "path":  "site/worker.mjs"
+                  },
+                  {
+                      "sha256":  "578DAFA9E7E28BD401E85058EED965198EDE707A0AFEEEC9DB92E5C8B9390C5D",
+                      "path":  "site/wrangler.jsonc"
+                  },
+                  {
+                      "sha256":  "FBBD4378DF2791C4E4FB52C6E1CDD50BCA8153D6D11463BA535176CD3EF88E1E",
                       "path":  "site/write-release-data.mjs"
+                  },
+                  {
+                      "sha256":  "8CCD99D7A313CC8F0EEDB3216F21B20F0C8303D84F37F6DDC3B57207A7A7509D",
+                      "path":  "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js"
+                  },
+                  {
+                      "sha256":  "F96FBAA7C6401D679A247C9E6CE39A0FE54D8CC6184A1DCE43DCD0468A6FA9E1",
+                      "path":  "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js.map"
                   },
                   {
                       "sha256":  "4E545EDD6E53EF3EEC22CA8EF2D8CDEDF1EBAE83857DFBEE0B60B996B92A2677",
                       "path":  "site/dist/crest.svg"
                   },
                   {
-                      "sha256":  "3EA247CA7FDCBFDC5CDAAEBE445D82882F651FE59218129D74F92A1267BDF2B8",
+                      "sha256":  "EEF8E11BCA9EDA68B9CC4A0E5D2B2F02011C86D82582EF118B1ADA48ED71758F",
                       "path":  "site/dist/index.html"
                   },
                   {
-                      "sha256":  "259EB99A3310D7F4FB93424999ADDC0327A07C195BF2E3BD8DE314833E708C1E",
+                      "sha256":  "EA1014700D7EABFC575DDDF418B72EA265995AC2B956FCC907CB6B6CF0877C60",
                       "path":  "site/dist/main.js"
                   },
                   {
@@ -30,12 +54,16 @@
                       "path":  "site/dist/release-data.json"
                   },
                   {
-                      "sha256":  "84CF9CF6CB2A04A9543C2F1D4D5A9DD34C78544C89909EE0288CA9EAA631C6C4",
+                      "sha256":  "4E62CDCCF98063DEF39F6D3E3FAA7635993154C1C22EDF10DC7763C4A5E0C428",
                       "path":  "site/dist/style.css"
                   },
                   {
                       "sha256":  "84E1C2427B1D523D9EE739DE88483F43648E2CF39A1098461D504988B86A8FFE",
                       "path":  ".github/workflows/pages.yml"
+                  },
+                  {
+                      "sha256":  "9424091B361DCDEED319F6BF786A1CA50A10B410FCCB3171BFCC7B11C3B9740A",
+                      "path":  ".github/workflows/rebuild-cloudflare.yml"
                   }
               ]
 }

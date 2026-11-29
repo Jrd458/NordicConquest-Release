@@ -18,11 +18,11 @@
                       "path":  "site/dist/crest.svg"
                   },
                   {
-                      "sha256":  "CC27E7492C64082B0B0AD1D0F7AE4BCB3847EA375F81BEE68BFE02B0587130CD",
+                      "sha256":  "3EA247CA7FDCBFDC5CDAAEBE445D82882F651FE59218129D74F92A1267BDF2B8",
                       "path":  "site/dist/index.html"
                   },
                   {
-                      "sha256":  "0F87A4C4280A646D6F3298210E61BC14794267792816BD9592AB8942C0A5AAF2",
+                      "sha256":  "259EB99A3310D7F4FB93424999ADDC0327A07C195BF2E3BD8DE314833E708C1E",
                       "path":  "site/dist/main.js"
                   },
                   {
@@ -30,7 +30,7 @@
                       "path":  "site/dist/release-data.json"
                   },
                   {
-                      "sha256":  "76333B037193A90B5F4CFBAD5A890AA6AC0AE8F17FE46F339BCE7F628DED2F3B",
+                      "sha256":  "84CF9CF6CB2A04A9543C2F1D4D5A9DD34C78544C89909EE0288CA9EAA631C6C4",
                       "path":  "site/dist/style.css"
                   },
                   {

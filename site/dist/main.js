@@ -12,7 +12,7 @@ export function presentRelease(data, document) {
   document.getElementById("notes-link").href = `${repository}/releases/tag/${encodeURIComponent(data.tag)}`;
   text("release-status", data.preview ? "Local page preview; public deployment has not been verified." : "Extract the complete folder, then run NordicConquest.Launcher.exe.");
   text("signature-status", data.signature === "Valid" ? "Publisher signature: valid in the release build" : data.signature === "Unsigned" ? "Publisher signature: unsigned beta build" : "Publisher signature: not reported for this release");
-  text("scan-status", data.defenderScan === "Passed" ? "Release build passed its Defender scan. No scan or signature guarantees a warning-free download." : "A checksum verifies a download; it does not establish Windows publisher trust.");
+  text("scan-status", data.defenderScan === "Passed" ? "This release ZIP has a matching report of a passed Defender scan. A scan does not guarantee safety." : "Defender scan: not reported for this release. Check the SHA-256 checksum and scan the extracted folder before running.");
   return true;
 }
 if (typeof document !== "undefined") {

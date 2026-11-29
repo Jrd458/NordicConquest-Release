@@ -1,6 +1,14 @@
 ﻿{
     "schemaVersion":  1,
+    "removed":  [
+                    "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js",
+                    "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js.map"
+                ],
     "files":  [
+                  {
+                      "sha256":  "C36D9E8C624EFF2C0FD506DE3A5671ECFF0A7363104F9490959580F98FE57491",
+                      "path":  "site/.gitignore"
+                  },
                   {
                       "sha256":  "1653C2EDCDD21E15828729EA0383F26DB830A3DF03332DE60CD52931E8A5E8E9",
                       "path":  "site/download-map.json"
@@ -28,14 +36,6 @@
                   {
                       "sha256":  "FBBD4378DF2791C4E4FB52C6E1CDD50BCA8153D6D11463BA535176CD3EF88E1E",
                       "path":  "site/write-release-data.mjs"
-                  },
-                  {
-                      "sha256":  "8CCD99D7A313CC8F0EEDB3216F21B20F0C8303D84F37F6DDC3B57207A7A7509D",
-                      "path":  "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js"
-                  },
-                  {
-                      "sha256":  "F96FBAA7C6401D679A247C9E6CE39A0FE54D8CC6184A1DCE43DCD0468A6FA9E1",
-                      "path":  "site/artifacts/WebsiteLauncher/WorkerDryRun/worker.js.map"
                   },
                   {
                       "sha256":  "4E545EDD6E53EF3EEC22CA8EF2D8CDEDF1EBAE83857DFBEE0B60B996B92A2677",

@@ -34,7 +34,7 @@
                       "path":  "site/dist/style.css"
                   },
                   {
-                      "sha256":  "1976DA78AE77338E48B7539304191261187D6F0372331C8C1AE77355BD5D974F",
+                      "sha256":  "84E1C2427B1D523D9EE739DE88483F43648E2CF39A1098461D504988B86A8FFE",
                       "path":  ".github/workflows/pages.yml"
                   }
               ]

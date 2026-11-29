@@ -24,7 +24,7 @@ jobs:
         run: node site/write-release-data.mjs
         env:
           GH_TOKEN: ${{ github.token }}
-      - uses: actions/configure-pages@v5
+      # Buildless site uses relative URLs; no Pages configuration/API lookup is needed here.
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site/dist

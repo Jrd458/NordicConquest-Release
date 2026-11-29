@@ -1,0 +1,41 @@
+﻿{
+    "schemaVersion":  1,
+    "files":  [
+                  {
+                      "sha256":  "F274B347C2414468D16771C8CC33595CF8A1DAD7B09D7880DC7097A2B8CC6B80",
+                      "path":  "site/package.json"
+                  },
+                  {
+                      "sha256":  "B5706D692A489CC50E84B65FA4477C872D7313A3C09D8E421E7274B51FCC40C5",
+                      "path":  "site/release-data.test.mjs"
+                  },
+                  {
+                      "sha256":  "A88786CABF27842C2E22066CB2BC4AFAA4FFC1960CAF2335D547599EB7F381FF",
+                      "path":  "site/write-release-data.mjs"
+                  },
+                  {
+                      "sha256":  "4E545EDD6E53EF3EEC22CA8EF2D8CDEDF1EBAE83857DFBEE0B60B996B92A2677",
+                      "path":  "site/dist/crest.svg"
+                  },
+                  {
+                      "sha256":  "CC27E7492C64082B0B0AD1D0F7AE4BCB3847EA375F81BEE68BFE02B0587130CD",
+                      "path":  "site/dist/index.html"
+                  },
+                  {
+                      "sha256":  "0F87A4C4280A646D6F3298210E61BC14794267792816BD9592AB8942C0A5AAF2",
+                      "path":  "site/dist/main.js"
+                  },
+                  {
+                      "sha256":  "5F1C488F82BA0FEB97A502CFD15B826BDC83BE1F9CE0F342AF6493887D347854",
+                      "path":  "site/dist/release-data.json"
+                  },
+                  {
+                      "sha256":  "76333B037193A90B5F4CFBAD5A890AA6AC0AE8F17FE46F339BCE7F628DED2F3B",
+                      "path":  "site/dist/style.css"
+                  },
+                  {
+                      "sha256":  "1976DA78AE77338E48B7539304191261187D6F0372331C8C1AE77355BD5D974F",
+                      "path":  ".github/workflows/pages.yml"
+                  }
+              ]
+}

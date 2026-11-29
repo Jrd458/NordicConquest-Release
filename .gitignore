@@ -1,0 +1,9 @@
+/release-assets/
+*.zip
+*.7z
+*.exe
+*.pdb
+*.sqlite3*
+*.db*
+*.local.json
+*.log
